@@ -10,15 +10,15 @@
   <a href="mailto:abdoayou4@gmail.com">Email</a>
 </p>
 
-## About me
+## About
 
 <img src="generated/about.svg" alt="About Abdelrhman, animated commit lines" width="100%" />
 
-## Technology, in tiles
+## Tech stack
 
 <img src="generated/stack.svg" alt="Animated technology tiles" width="100%" />
 
-## GitHub at a glance
+## GitHub statistics
 
 <img src="generated/stats.svg" alt="GitHub commits, pull requests, issues, stars and repositories" width="100%" />
 
@@ -26,12 +26,12 @@
 
 <img src="generated/languages.svg" alt="100 square language distribution from public repositories" width="100%" />
 
-## Contribution rhythm
+## Contribution activity
 
 <img src="generated/streak.svg" alt="52 week GitHub contribution calendar" width="100%" />
 
 ## Selected projects
 
-<img src="generated/projects.svg" alt="News App, Menu App, Notes App and Meshwark App" width="100%" />
+<img src="generated/projects.svg" alt="News App, Menu App, Notes App and Contact App" width="100%" />
 
 <img src="generated/footer.svg" alt="Animated git push: Everything up-to-date" width="100%" />

@@ -1,8 +1,12 @@
 {
   "name": "Abdelrhman Fathy",
   "username": "3bdrhman261",
-  "role": "Flutter Developer",
+  "role": "Junior Flutter Developer",
   "location": "Egypt",
+  "about": {
+    "education": "Computer Science Student",
+    "interest": "Interested in mobile development and software engineering."
+  },
   "socials": {
     "instagram": "3bdrhman.ll",
     "linkedin": "abdelrhman-fathy-2b6234369",
@@ -20,29 +24,9 @@
     { "name": "Power BI", "color": "F2C811" }, { "name": "Excel", "color": "217346" }
   ],
   "projects": [
-  {
-    "name": "News App",
-    "repo": "News",
-    "summary": "A Flutter news app with API integration, search, categories and article details.",
-    "icon": "◉"
-  },
-  {
-    "name": "Menu App",
-    "repo": "menu_app",
-    "summary": "A digital menu application built with Flutter and SQLite.",
-    "icon": "▤"
-  },
-  {
-    "name": "Notes App",
-    "repo": "Notes",
-    "summary": "A simple and organized notes application built with Flutter.",
-    "icon": "✎"
-  },
-  {
-    "name": "Contact App",
-    "repo": "contact_App",
-    "summary": "A contact management application built with C++.",
-    "icon": "⌁"
-  }
+    { "name": "News App", "repo": "News", "icon": "N" },
+    { "name": "Menu App", "repo": "menu_app", "icon": "M" },
+    { "name": "Notes App", "repo": "Notes", "icon": "N" },
+    { "name": "Contact App", "repo": "contact_App", "icon": "C" }
 ]
 }
