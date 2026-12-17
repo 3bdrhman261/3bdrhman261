@@ -1,0 +1,48 @@
+{
+  "name": "Abdelrhman Fathy",
+  "username": "3bdrhman261",
+  "role": "Flutter Developer",
+  "location": "Egypt",
+  "socials": {
+    "instagram": "3bdrhman.ll",
+    "linkedin": "abdelrhman-fathy-2b6234369",
+    "email": "abdoayou4@gmail.com"
+  },
+  "skills": [
+    { "name": "Flutter", "color": "02569B" }, { "name": "Dart", "color": "0175C2" },
+    { "name": "Firebase", "color": "FFCA28" }, { "name": "REST APIs", "color": "41B883" },
+    { "name": "BLoC", "color": "5B4BDB" }, { "name": "Cubit", "color": "7468E8" },
+    { "name": "Clean Architecture", "color": "00A884" }, { "name": "SQLite", "color": "003B57" },
+    { "name": "Hive", "color": "F7C948" }, { "name": "Git", "color": "F05032" },
+    { "name": "GitHub", "color": "8B949E" }, { "name": "Python", "color": "3776AB" },
+    { "name": "C", "color": "A8B9CC" }, { "name": "C++", "color": "00599C" },
+    { "name": "C#", "color": "68217A" }, { "name": "MySQL", "color": "4479A1" },
+    { "name": "Power BI", "color": "F2C811" }, { "name": "Excel", "color": "217346" }
+  ],
+  "projects": [
+  {
+    "name": "News App",
+    "repo": "News",
+    "summary": "A Flutter news app with API integration, search, categories and article details.",
+    "icon": "◉"
+  },
+  {
+    "name": "Menu App",
+    "repo": "menu_app",
+    "summary": "A digital menu application built with Flutter and SQLite.",
+    "icon": "▤"
+  },
+  {
+    "name": "Notes App",
+    "repo": "Notes",
+    "summary": "A simple and organized notes application built with Flutter.",
+    "icon": "✎"
+  },
+  {
+    "name": "Contact App",
+    "repo": "contact_App",
+    "summary": "A contact management application built with C++.",
+    "icon": "⌁"
+  }
+]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "github-profile-readme",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "generate": "node scripts/generate.js" },
+  "dependencies": { "sharp": "^0.34.3" }
+}
