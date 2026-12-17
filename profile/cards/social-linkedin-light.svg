@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="96" viewBox="0 0 300 96" role="img" aria-label="LinkedIn contact card"><title>LinkedIn contact card</title><style>
+    :root{color-scheme:light dark;--bg:#FBF3EC;--fg:#1E0B0C;--panel:#FBF3EC;--muted:#7A5E5A;--line:#EAD3CC;--soft:#F1E2DD;--grid:#EAD3CC;--accent:#E1141A;--accent2:#9A0B10;--terminal:#FBF3EC}
+    .bg{fill:var(--bg)}.panel{fill:var(--panel);stroke:var(--line);stroke-width:1.2}.muted{fill:var(--muted)}
+    .tile{transform-box:fill-box;transform-origin:center;animation:pixel-loop 12s linear infinite;animation-delay:var(--d,0s)}
+    .pulse{animation:pulse 12s linear infinite}.draw{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 12s linear infinite}
+    @keyframes pixel-loop{0%,67%{opacity:1;transform:scale(1)}76%,87%{opacity:0;transform:scale(.78)}100%{opacity:1;transform:scale(1)}}
+    @keyframes pulse{0%,100%{opacity:1}75%,87%{opacity:.2}}
+    @keyframes draw{0%,65%{stroke-dashoffset:0}78%,88%{stroke-dashoffset:600}100%{stroke-dashoffset:0}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+  </style><rect class="bg" width="100%" height="100%" rx="16"/><rect x="8" y="8" width="284" height="80" rx="4" fill="var(--panel)" class="panel"/><rect x="24" y="24" width="48" height="48" rx="4" fill="var(--accent)" /><text x="48" y="56.64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#fff" font-weight="800" text-anchor="middle">LI</text><text x="88" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="var(--fg)" font-weight="700">LinkedIn</text><text x="88" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="var(--muted)" >Connect</text></svg>

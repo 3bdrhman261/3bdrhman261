@@ -4,8 +4,13 @@
   "role": "Junior Flutter Developer",
   "location": "Egypt",
   "about": {
-    "education": "Computer Science Student",
-    "interest": "Interested in mobile development and software engineering."
+    "education": "Computer Science student at El Shorouk Academy",
+    "messages": [
+      "Building Flutter applications with clean architecture.",
+      "Improving my skills in Flutter state management using BLoC and Cubit.",
+      "Developed Flutter applications including News App, Menu App, and Notes App.",
+      "Studying Computer Science and developing my mobile development skills."
+    ]
   },
   "socials": {
     "instagram": "3bdrhman.ll",
@@ -15,18 +20,17 @@
   "skills": [
     { "name": "Flutter", "color": "02569B" }, { "name": "Dart", "color": "0175C2" },
     { "name": "Firebase", "color": "FFCA28" }, { "name": "REST APIs", "color": "41B883" },
-    { "name": "BLoC", "color": "5B4BDB" }, { "name": "Cubit", "color": "7468E8" },
-    { "name": "Clean Architecture", "color": "00A884" }, { "name": "SQLite", "color": "003B57" },
-    { "name": "Hive", "color": "F7C948" }, { "name": "Git", "color": "F05032" },
-    { "name": "GitHub", "color": "8B949E" }, { "name": "Python", "color": "3776AB" },
-    { "name": "C", "color": "A8B9CC" }, { "name": "C++", "color": "00599C" },
-    { "name": "C#", "color": "68217A" }, { "name": "MySQL", "color": "4479A1" },
-    { "name": "Power BI", "color": "F2C811" }, { "name": "Excel", "color": "217346" }
+    { "name": "Dio", "color": "7047EB" }, { "name": "BLoC", "color": "5B4BDB" },
+    { "name": "Cubit", "color": "7468E8" }, { "name": "Clean Architecture", "color": "00A884" },
+    { "name": "SQLite", "color": "003B57" }, { "name": "Hive", "color": "F7C948" },
+    { "name": "SharedPreferences", "color": "41B883" }, { "name": "Git", "color": "F05032" },
+    { "name": "GitHub", "color": "8B949E" }, { "name": "go_router", "color": "5468FF" },
+    { "name": "Python", "color": "3776AB" }, { "name": "C++", "color": "00599C" }
   ],
   "projects": [
-    { "name": "News App", "repo": "News", "icon": "N" },
-    { "name": "Menu App", "repo": "menu_app", "icon": "M" },
-    { "name": "Notes App", "repo": "Notes", "icon": "N" },
-    { "name": "Contact App", "repo": "contact_App", "icon": "C" }
+    { "name": "News App", "repo": "News", "summary": "A Flutter news application featuring API-powered news feeds, search, categories, and article details.", "tags": ["Flutter", "REST API", "Dart"], "icon": "N" },
+    { "name": "Menu App", "repo": "menu_app", "summary": "A digital menu application with meal management, local storage, and a responsive interface.", "tags": ["Flutter", "SQLite", "Hive"], "icon": "M" },
+    { "name": "Notes App", "repo": "Notes", "summary": "A simple notes application built with Flutter.", "tags": ["Flutter", "Dart", "Mobile"], "icon": "N" },
+    { "name": "Contact App", "repo": "contact_App", "summary": "A contact management application built with C++.", "tags": ["C++", "OOP", "Management"], "icon": "C" }
 ]
 }

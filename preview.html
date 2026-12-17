@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile README · Light and dark preview</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;padding:28px;background:#eee4dc;color:#291b1b;font:14px ui-monospace,monospace}
+    h1{max-width:1280px;margin:0 auto 20px;font-size:18px}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1280px;margin:auto}
+    .mode{padding:18px;border:1px solid #d4c2bc;border-radius:16px;background:#fbf3ec;min-width:0}.mode.dark{background:#100809;border-color:#2e1a1c;color:#fbf3ec}
+    h2{font-size:13px;margin:0 0 14px}.card{display:block;width:100%;margin:0 0 12px}.row{display:flex;gap:2%;align-items:flex-start}.half{width:49%}
+    img{display:block;height:auto}.links{display:flex;gap:2%;margin:12px 0}.links img{width:23%}
+    @media(max-width:900px){main{grid-template-columns:1fr}body{padding:12px}.mode{padding:10px}}
+  </style>
+</head>
+<body>
+  <h1>GitHub profile README · rendered card preview</h1>
+  <main>
+    <section class="mode light"><h2>Light mode · README width</h2>
+      <img class="card" src="profile/cards/header-light.svg" alt="Pixel portrait and username">
+      <img class="card" src="profile/cards/about-light.svg" alt="Terminal profile log">
+      <img class="card" src="profile/cards/stack-light.svg" alt="Technology cards">
+      <div class="row"><img class="half" src="profile/cards/stats-light.svg" alt="GitHub statistics"><img class="half" src="profile/cards/languages-light.svg" alt="Language distribution"></div>
+      <img class="card" src="profile/cards/streak-light.svg" alt="Contribution calendar">
+      <img class="card" src="profile/cards/projects-light.svg" alt="Project cards">
+      <div class="links"><img src="profile/cards/social-instagram-light.svg" alt="Instagram"><img src="profile/cards/social-github-light.svg" alt="GitHub"><img src="profile/cards/social-linkedin-light.svg" alt="LinkedIn"><img src="profile/cards/social-email-light.svg" alt="Email"></div>
+      <img class="card" src="profile/cards/footer-light.svg" alt="Terminal footer">
+    </section>
+    <section class="mode dark"><h2>Dark mode · README width</h2>
+      <img class="card" src="profile/cards/header-dark.svg" alt="Pixel portrait and username">
+      <img class="card" src="profile/cards/about-dark.svg" alt="Terminal profile log">
+      <img class="card" src="profile/cards/stack-dark.svg" alt="Technology cards">
+      <div class="row"><img class="half" src="profile/cards/stats-dark.svg" alt="GitHub statistics"><img class="half" src="profile/cards/languages-dark.svg" alt="Language distribution"></div>
+      <img class="card" src="profile/cards/streak-dark.svg" alt="Contribution calendar">
+      <img class="card" src="profile/cards/projects-dark.svg" alt="Project cards">
+      <div class="links"><img src="profile/cards/social-instagram-dark.svg" alt="Instagram"><img src="profile/cards/social-github-dark.svg" alt="GitHub"><img src="profile/cards/social-linkedin-dark.svg" alt="LinkedIn"><img src="profile/cards/social-email-dark.svg" alt="Email"></div>
+      <img class="card" src="profile/cards/footer-dark.svg" alt="Terminal footer">
+    </section>
+  </main>
+</body>
+</html>
